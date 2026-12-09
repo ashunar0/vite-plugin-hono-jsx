@@ -16,7 +16,7 @@ export default defineConfig({
 })
 ```
 
-Requires hono 4.13.1 or later and Vite 8.
+Requires hono 4.13.1 or later (4 or 5) and Vite 8.
 
 ## Options
 

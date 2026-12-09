@@ -43,14 +43,14 @@
     "e2e": "node e2e/basic.mjs"
   },
   "peerDependencies": {
-    "hono": "^4.13.1",
+    "hono": "^4.13.1 || ^5.0.0",
     "vite": "^8.0.0"
   },
   "dependencies": {
     "magic-string": "^1.4.5"
   },
   "devDependencies": {
-    "hono": "^4.13.16",
+    "hono": "^5.0.0",
     "playwright": "^1.64.1",
     "typescript": "^7.0.2",
     "vite": "^8.3.6"
